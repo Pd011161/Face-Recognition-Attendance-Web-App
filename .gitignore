@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+.env
+.venv/
+venv/
+env/
+*.env
+instance/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+
+# VS Code
+.vscode/
+
+# FastAPI uploads/static/temp files
+uploads/
+static/
+temp/
+*.log
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+.next/
+out/
+build/
+dist/
+
+# Test output
+coverage/
+jest-coverage/
+
+# Logs
+logs/
+*.log
+
+# React build output
+*.local
+*.lock
+*.cache
+
+# Ignore images, you can allow /images/sample/ etc. by exception
+/images/
