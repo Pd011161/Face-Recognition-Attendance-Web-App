@@ -32,14 +32,19 @@ Supports real-time check-in/check-out with webcam, geolocation, and photo eviden
 ### 1. Clone the repository
 
 ```bash
+# Clone this repository
 git clone https://github.com/yourusername/webapp-facerec-checkin-work.git
+
+# Move into the project directory
 cd webapp-facerec-checkin-work
 ```
 
 ### 2. Build and Run container 
 ```bash
+# Build the Docker images
 docker compose build
 
+# Start the containers in detached mode
 docker compose up -d
 ```
 
