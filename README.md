@@ -1,5 +1,9 @@
 # Face Recognition Attendance Web App
 
+🎬 Demo Video
+
+[![Watch the demo](https://img.youtube.com/vi/rfLc-Wl0ojI/hqdefault.jpg)](https://www.youtube.com/watch?v=rfLc-Wl0ojI)
+
 A web-based system for **attendance management using face recognition**, combining FastAPI (Python) as backend and Next.js (React) as frontend.  
 Supports real-time check-in/check-out with webcam, geolocation, and photo evidence. Suitable for small organizations, schools, or teams wanting to automate attendance with modern web technologies.
 
