@@ -3,5 +3,17 @@ name = "backend"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.9"
-dependencies = []
+requires-python = ">=3.11"
+dependencies = [
+    "dlib>=20.0.1",
+    "fastapi>=0.136.0",
+    "insightface>=0.7.3",
+    "numpy>=2.4.4",
+    "onnxruntime>=1.24.4",
+    "opencv-python>=4.13.0.92",
+    "pillow>=12.2.0",
+    "python-multipart>=0.0.26",
+    "retina-face>=0.0.17",
+    "tf-keras>=2.21.0",
+    "uvicorn>=0.44.0",
+]

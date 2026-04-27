@@ -3,6 +3,8 @@ dlib
 fastapi 
 uvicorn 
 python-multipart 
-face_recognition 
 opencv-python
 pillow
+insightface
+retina-face
+tf-keras
